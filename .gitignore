@@ -1,0 +1,33 @@
+# --- Kaggle data: the course rules forbid sharing it ---
+*.csv
+*.zip
+data/
+content/
+# Allow my own result files (metrics only, never raw data)
+!results/*.csv
+
+# --- Personal notes: kept local, not pushed ---
+docs/
+
+# --- Secrets ---
+kaggle.json
+.kaggle/
+.env
+
+# --- Model weights / large outputs (save these to Drive instead) ---
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npy
+*.npz
+
+# --- Python / Jupyter ---
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
